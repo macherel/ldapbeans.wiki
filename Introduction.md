@@ -65,4 +65,4 @@ LdapBeanManager manager = LdapBeanManager.getInstance("ldap://localhost:389", "o
     }
 }
 ```
-You can find more complex samples on [Features] page.
+You can find more complex samples on [Features](./Features) page.
