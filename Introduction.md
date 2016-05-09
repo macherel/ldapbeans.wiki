@@ -1,10 +1,10 @@
-= Introduction =
+# Introduction
 
 LDAPBeans is an easy way to read and write object to a LDAP directory.
 
-= Code sample =
+# Code sample
 
-=== Person.java ===
+### Person.java
 ```java
 import ldapbeans.annotation.LdapAttribute;
 import ldapbeans.annotation.ObjectClass;
@@ -29,7 +29,7 @@ public interface Person extends LdapBean {
 }
 ```
 
-=== Sample.java ===
+### Sample.java
 ```java
 public class Sample {
     public static void main(String[] args) {
